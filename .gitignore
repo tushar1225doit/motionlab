@@ -1,0 +1,16 @@
+*.pt
+*.pth
+__pycache__/
+.venv/
+.env
+.streamlit/secrets.toml
+models/*
+!models/README.md
+data/
+runs/
+*.zip
+*.ipynb
+.env.*
+*.npz
+.ipynb_checkpoints/
+.vscode/

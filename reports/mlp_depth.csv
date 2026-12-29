@@ -1,0 +1,4 @@
+Layers,Neurons,Parameters,Best Epoch,Epochs Trained,Val Loss,Val Accuracy (%),Val Macro F1,Training Time (s)
+1,64,49606,5,10,0.4831,85.5714,0.8545,1.3094
+2,64,53766,2,7,0.4761,83.7143,0.8349,1.076
+3,64,57926,2,7,0.4561,84.7143,0.8467,1.5812

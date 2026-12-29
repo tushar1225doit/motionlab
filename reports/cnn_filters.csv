@@ -1,0 +1,5 @@
+Layers,Filters,Kernel Size,Parameters,Best Epoch,Epochs Trained,Val Loss,Val Accuracy (%),Val Macro F1,Training Time (s)
+3,16,4,2582,5,10,0.4231,87.9286,0.8828,5.2124
+3,32,4,9254,7,12,0.4078,88.2143,0.8862,11.6671
+3,64,4,34886,2,7,0.4017,87.9286,0.8817,15.2002
+3,128,4,135302,2,7,0.335,88.4286,0.8867,40.2355

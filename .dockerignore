@@ -1,0 +1,12 @@
+.git
+models/
+data/
+runs/
+docs/
+.github/
+**/__pycache__/
+*.pt
+*.zip
+*.ipynb
+.env*
+.streamlit/secrets.toml

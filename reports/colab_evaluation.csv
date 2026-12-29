@@ -1,0 +1,10 @@
+Model,Condition,Accuracy,Macro Precision,Macro Recall,Macro F1
+MLP,Complete,0.866,0.8674,0.8639,0.8644
+MLP,Missing Accelerometer,0.472,0.4067,0.4971,0.4006
+MLP,Missing Gyroscope,0.4615,0.4889,0.4345,0.3502
+Standard CNN,Complete,0.9111,0.9123,0.9123,0.9107
+Standard CNN,Missing Accelerometer,0.492,0.4514,0.5127,0.432
+Standard CNN,Missing Gyroscope,0.5775,0.6094,0.5681,0.5107
+Robust CNN,Complete,0.9043,0.904,0.9069,0.9038
+Robust CNN,Missing Accelerometer,0.6267,0.6667,0.6427,0.6293
+Robust CNN,Missing Gyroscope,0.8324,0.8335,0.8294,0.8277
